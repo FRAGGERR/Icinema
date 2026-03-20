@@ -1,0 +1,15 @@
+# Maven / Gradle
+/target/
+/.classpath
+/.project
+/.settings/
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
